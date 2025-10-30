@@ -1,0 +1,11 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+div {
+  background-color: #f0f0f0;
+  padding-left: 20px;
+  border-radius: 10px;
+  border-width: 100px;
+  margin: 20px 0  20px 0;
+}
